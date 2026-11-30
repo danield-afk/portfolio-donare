@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PortfÃ³lio â€” CodificaÃ§Ã£o para Back-End | Daniel - T.I. 3D</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>PortfÃ³lio â€” CodificaÃ§Ã£o para Back-End</h1>
+    <p>Aluno: Daniel | Turma: T.I. 3D | SESI / SENAI (2026.2)</p>
+  </header>
+  <nav><a href="../index.html">â¬… Voltar para o PortfÃ³lio Geral</a></nav>
+  <main>
+    <section>
+      <h2>1. O que foi estudado</h2>
+      <p>ProgramaÃ§Ã£o Orientada a Objetos (Classes e Construtores), modularizaÃ§Ã£o com <code>require/module.exports</code>, funÃ§Ãµes assÃ­ncronas (<code>async/await</code>) e blocos <code>try/catch</code>.</p>
+    </section>
+    <section>
+      <h2>2. Atividades PrÃ¡ticas Realizadas</h2>
+      <p>No <strong>Passo 3</strong>, codifiquei a entidade de domÃ­nio <code>Usuario</code> e a primeira rota funcional <code>POST /usuarios</code> retornando <strong>HTTP 201 Created</strong>:</p>
+      <pre>class Usuario {
+  constructor(id_usuario, nome, email) {
+    this.id_usuario = id_usuario;
+    this.nome = nome;
+    this.email = email;
+  }
+}
+
+async function criarUsuario(req, res) {
+  try {
+    const { nome, email } = req.body;
+    const novoUsuario = await usuarioService.registrar({ nome, email });
+    return res.status(201).json(novoUsuario);
+  } catch (error) {
+    return res.status(400).json({ erro: error.message });
+  }
+}</pre>
+    </section>
+    <section>
+      <h2>3. Minha AutoavaliaÃ§Ã£o</h2>
+      <p>Ganhei seguranÃ§a na escrita de cÃ³digo assÃ­ncrono em Node.js e no tratamento de exceÃ§Ãµes para evitar quedas do servidor.</p>
+    </section>
+  </main>
+  <footer>PortfÃ³lio Integrado Digital â€” Daniel (T.I. 3D) | SESI / SENAI</footer>
+</body>
+</html>
+
