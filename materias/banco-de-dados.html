@@ -1,37 +1,37 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PortfÃ³lio â€” Banco de Dados | Daniel - T.I. 3D</title>
+  <title>Portfólio — Banco de Dados | Daniel - T.I. 3D</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
   <header>
-    <h1>PortfÃ³lio â€” Banco de Dados</h1>
+    <h1>Portfólio — Banco de Dados</h1>
     <p>Aluno: Daniel | Turma: T.I. 3D | SESI / SENAI (2026.2)</p>
   </header>
-  <nav><a href="../index.html">â¬… Voltar para o PortfÃ³lio Geral</a></nav>
+  <nav><a href="../index.html">⬅ Voltar para o Portfólio Geral</a></nav>
   <main>
     <section>
       <h2>1. O que foi estudado</h2>
-      <p>Modelagem relacional, cardinalidade (<code>1:N</code>), chaves primÃ¡rias (<strong>UUID</strong>) e estrangeiras, tipagem de atributos (String, Integer, Enum, DateTime) e persistÃªncia com <strong>PostgreSQL</strong> e <strong>Prisma ORM</strong>.</p>
+      <p>Modelagem relacional, cardinalidade (<code>1:N</code>), chaves primárias (<strong>UUID</strong>) e estrangeiras, tipagem de atributos (String, Integer, Enum, DateTime) e persistência com <strong>PostgreSQL</strong> e <strong>Prisma ORM</strong>.</p>
     </section>
     <section>
-      <h2>2. Atividades PrÃ¡ticas Realizadas</h2>
-      <p>No <strong>Passo 2</strong> e na <strong>DocumentaÃ§Ã£o da API</strong>, modelei o relacionamento <code>[Usuario] 1 ---- N [Donativo]</code> garantindo integridade referencial (RN04: nÃ£o excluir instituiÃ§Ã£o com doaÃ§Ãµes ativas):</p>
+      <h2>2. Atividades Práticas Realizadas</h2>
+      <p>No <strong>Passo 2</strong> e na <strong>Documentação da API</strong>, modelei o relacionamento <code>[Usuario] 1 ---- N [Donativo]</code> garantindo integridade referencial (RN04: não excluir instituição com doações ativas):</p>
       <table>
-        <tr><th>Entidade</th><th>Chave PrimÃ¡ria</th><th>Principais Atributos</th></tr>
-        <tr><td><strong>Usuario</strong></td><td><code>id_usuario</code> (UUID)</td><td><code>nome</code>, <code>email</code> (Ãšnico), <code>tipo</code> (DOADOR / INSTITUICAO), <code>createdAt</code></td></tr>
+        <tr><th>Entidade</th><th>Chave Primária</th><th>Principais Atributos</th></tr>
+        <tr><td><strong>Usuario</strong></td><td><code>id_usuario</code> (UUID)</td><td><code>nome</code>, <code>email</code> (Único), <code>tipo</code> (DOADOR / INSTITUICAO), <code>createdAt</code></td></tr>
         <tr><td><strong>Donativo</strong></td><td><code>id_donativo</code> (UUID)</td><td><code>item_nome</code>, <code>quantidade</code> (&gt; 0), <code>status</code>, <code>id_instituicao</code> (FK)</td></tr>
       </table>
     </section>
     <section>
-      <h2>3. Minha AutoavaliaÃ§Ã£o</h2>
-      <p>Compreendi que definir bem os tipos de dados e relacionamentos no inÃ­cio evita inconsistÃªncias graves no sistema.</p>
+      <h2>3. Minha Autoavaliação</h2>
+      <p>Compreendi que definir bem os tipos de dados e relacionamentos no início evita inconsistências graves no sistema.</p>
     </section>
   </main>
-  <footer>PortfÃ³lio Integrado Digital â€” Daniel (T.I. 3D) | SESI / SENAI</footer>
+  <footer>Portfólio Integrado Digital — Daniel (T.I. 3D) | SESI / SENAI</footer>
 </body>
 </html>
 

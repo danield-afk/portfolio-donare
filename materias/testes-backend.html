@@ -1,40 +1,40 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PortfÃ³lio â€” Testes de Back-End | Daniel - T.I. 3D</title>
+  <title>Portfólio — Testes de Back-End | Daniel - T.I. 3D</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
   <header>
-    <h1>PortfÃ³lio â€” Testes de Back-End</h1>
+    <h1>Portfólio — Testes de Back-End</h1>
     <p>Aluno: Daniel | Turma: T.I. 3D | SESI / SENAI (2026.2)</p>
   </header>
-  <nav><a href="../index.html">â¬… Voltar para o PortfÃ³lio Geral</a></nav>
+  <nav><a href="../index.html">⬅ Voltar para o Portfólio Geral</a></nav>
   <main>
     <section>
       <h2>1. O que foi estudado</h2>
-      <p>Testes automatizados de integraÃ§Ã£o em APIs REST utilizando <strong>Vitest</strong> e <strong>Supertest</strong>, validaÃ§Ã£o de status codes HTTP (<code>200</code>, <code>201</code>, <code>204</code>, <code>400</code>, <code>404</code>) e assertivas (<code>toEqual</code>, <code>toHaveProperty</code>, <code>toMatch</code>).</p>
+      <p>Testes automatizados de integração em APIs REST utilizando <strong>Vitest</strong> e <strong>Supertest</strong>, validação de status codes HTTP (<code>200</code>, <code>201</code>, <code>204</code>, <code>400</code>, <code>404</code>) e assertivas (<code>toEqual</code>, <code>toHaveProperty</code>, <code>toMatch</code>).</p>
     </section>
     <section>
-      <h2>2. Atividades PrÃ¡ticas Realizadas</h2>
+      <h2>2. Atividades Práticas Realizadas</h2>
       <ul>
-        <li><strong>SuÃ­te de Testes CRUD (<code>/usuarios</code>):</strong> ImplementaÃ§Ã£o de cenÃ¡rios para GET, POST, PUT e DELETE, validando campos obrigatÃ³rios (nome, email, idade), limites de caracteres (3 a 100), regex de e-mail e faixa etÃ¡ria (18 a 120 anos).</li>
-        <li><strong>CritÃ©rios de AceitaÃ§Ã£o (Projeto Donare):</strong> Mapeamento de cenÃ¡rios de teste para impedir e-mail duplicado (HTTP 400) e pedido associado a ID inexistente (HTTP 404).</li>
+        <li><strong>Suíte de Testes CRUD (<code>/usuarios</code>):</strong> Implementação de cenários para GET, POST, PUT e DELETE, validando campos obrigatórios (nome, email, idade), limites de caracteres (3 a 100), regex de e-mail e faixa etária (18 a 120 anos).</li>
+        <li><strong>Critérios de Aceitação (Projeto Donare):</strong> Mapeamento de cenários de teste para impedir e-mail duplicado (HTTP 400) e pedido associado a ID inexistente (HTTP 404).</li>
       </ul>
-      <pre>test("Deve retornar 400 quando o email for invÃ¡lido", async () => {
+      <pre>test("Deve retornar 400 quando o email for inválido", async () => {
   const response = await criarUsuario({ email: "email-invalido" });
   expect(response.status).toBe(400);
-  expect(response.body.message).toBe("Informe um email vÃ¡lido");
+  expect(response.body.message).toBe("Informe um email válido");
 });</pre>
     </section>
     <section>
-      <h2>3. Minha AutoavaliaÃ§Ã£o</h2>
-      <p>Aprendi a pensar em todos os cenÃ¡rios em que o usuÃ¡rio pode enviar dados errados e a automatizar essa verificaÃ§Ã£o antes de publicar a API.</p>
+      <h2>3. Minha Autoavaliação</h2>
+      <p>Aprendi a pensar em todos os cenários em que o usuário pode enviar dados errados e a automatizar essa verificação antes de publicar a API.</p>
     </section>
   </main>
-  <footer>PortfÃ³lio Integrado Digital â€” Daniel (T.I. 3D) | SESI / SENAI</footer>
+  <footer>Portfólio Integrado Digital — Daniel (T.I. 3D) | SESI / SENAI</footer>
 </body>
 </html>
 
